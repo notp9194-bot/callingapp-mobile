@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/"
+title = "CallingApp Pro"
+version = "1.0.0"
+id = "artifacts/callingapp"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/" ]
+localPort = 22795
+
+[services.development]
+run = "pnpm --filter @workspace/callingapp run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/callingapp", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/callingapp", "run", "serve" ]
+
+[services.env]
+PORT = "22795"
+BASE_PATH = "/"

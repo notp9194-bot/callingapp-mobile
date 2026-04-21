@@ -1,0 +1,31 @@
+# Node modules — EAS khud install karega
+node_modules/
+**/node_modules/
+
+# Workspace ke baki artifacts (zaroorat nahi)
+../../artifacts/api-server/
+../../artifacts/mockup-sandbox/
+../../scripts/
+
+# Build/cache files
+.expo/
+dist/
+build/
+.next/
+coverage/
+*.log
+*.tar.gz
+*.zip
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# Git
+.git/
+.gitignore
+
+# Docs
+README.md
+*.md
